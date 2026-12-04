@@ -8,6 +8,8 @@ license: MIT
 authors:
   - family-names: Gowda
     given-names: Krishna V.
+    orcid: "https://orcid.org/0009-0006-8712-2183"
+    affiliation: "Vidyashilp University"
 repository-code: "https://github.com/Krishna-V-Gowda/EDA-InsightLab-Apex"
 url: "https://krishna-v-gowda.github.io/EDA-InsightLab-Apex/"
 abstract: "A local-first statistical discovery platform for exploratory data analysis, preprocessing, feature engineering, feature selection, PCA, and exportable analytical workflows."
